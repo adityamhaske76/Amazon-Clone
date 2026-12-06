@@ -1,0 +1,1 @@
+let msg = document.querySelector(alert("WELCOME TO AMAZON WEBSITE"));

@@ -1,0 +1,75 @@
+* {
+    margin: 0;
+    font-family: Arial;
+    border: border-box;
+}
+.logo-sec{
+    background-color: #222f3d;
+    border-bottom: 1px solid white;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 30px;
+}
+.logo-a{
+    background-color: #222f3d;
+    background-image: url("amazon_logo.png");
+    background-size: cover;
+    height: 80px;
+    width: 160px;
+    cursor: pointer;
+}
+.signin-panel{
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 50px;
+}
+.signin-box{
+    height: 350px;
+    width: 300px;
+    border: 1px solid gray;
+    background-color: aliceblue;
+    border-radius: 5px;
+}
+.margin{
+    margin-left: 30px;
+}
+.signin-box p{
+    margin-top: 30px;
+    font-size: 1.25rem;
+}
+.signin-box h3{
+    margin-top: 20px;
+    font-size: 1rem;
+}
+.email-input{
+    height: 25px;
+    width: 220px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+.pass-input{
+    height: 25px;
+    width: 220px;
+    margin-top: 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+.continue{
+    background-color: gold;
+    margin-top: 20px;
+    height: 40px;
+    width: 150px;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.continue a{
+    text-align: center;
+    color: white;
+}
